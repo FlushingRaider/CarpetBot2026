@@ -1,0 +1,27 @@
+{
+  "location": {
+    "front": 9,
+    "left": 9
+  },
+  "absoluteEncoderOffset":-357.0567269233075,
+  "drive": {
+    "type": "sparkmax_neo",
+    "id": 2,
+    "canbus": null
+  },
+  "inverted": {
+    "drive": true,
+    "angle": false
+  },
+  "angle": {
+    "type": "sparkmax_neo",
+    "id": 1,
+    "canbus": null
+  },
+  "encoder": {
+    "type": "ma3",
+    "id": 2,
+    "canbus": null
+  },
+  "absoluteEncoderInverted": true
+}
